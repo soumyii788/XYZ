@@ -2,7 +2,7 @@
 
 XYZ is a web application for tracking logistics cases created from carrier email
 threads. It includes a React dashboard and a Django REST API, with optional
-Gemini-powered email analysis and summaries.
+Gemini-powered email analysis and summarizes.
 
 ## Project structure
 
